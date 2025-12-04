@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE CULTURE | Каталог кофе</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 10px 25px;
+            background: white;
+            border: 2px solid #8B4513;
+            border-radius: 25px;
+            color: #5D4037;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: #8B4513;
+            color: white;
+        }
+        
+        .catalog-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .catalog-table th {
+            background: #3E2723;
+            color: white;
+            padding: 20px;
+            text-align: left;
+        }
+        
+        .catalog-table td {
+            padding: 20px;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        .catalog-table tr:nth-child(even) {
+            background: #FEF2DD;
+        }
+        
+        .catalog-table tr:hover {
+            background: #FFE0B2;
+        }
+        
+        .in-stock {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        .out-of-stock {
+            color: #F44336;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- ШАПКА -->
+<header class="header fixed-header">
+    <div class="header-container">
+        <!-- ЛОГОТИП -->
+        <div class="logo-icon" style="position: absolute; left: 20px; top: 15px;">
+            <img src="images/LOGO.jpg" alt="Логотип" 
+                 style="width: 98px; height: 98px; border-radius: 10px; border: 2px solid #ffd79b;
+                        box-shadow: 0 3px 10px rgba(0,0,0,0.2);">
+        </div>
+        
+        <!-- ЦЕНТРАЛЬНАЯ ЧАСТЬ -->
+        <div class="header-center" style="text-align: center; width: 100%;">
+            <h1 style="color: #ffd79b; text-shadow: 2px 2px 6px rgba(0,0,0,0.5); 
+                font-size: 2.2rem; margin-bottom: 5px; letter-spacing: 1px;">
+                ULTIMATE CULTURE
+            </h1>
+            <p style="color: #D7CCC8; font-size: 14px; font-style: italic;">
+                Каталог товаров
+            </p>
+        </div>
+        
+        <!-- НАВИГАЦИЯ -->
+        <nav class="nav" style="position: absolute; right: 20px; top: 25px;">
+            <a href="index.html" class="nav-link" id="home-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="delivery.html" class="nav-link">Доставка</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contact.html" class="nav-link">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+
+    <!-- ГЕРОЙ -->
+    <section style="
+        background: linear-gradient(rgb(62, 39, 35), rgba(62, 39, 35, 0.901));
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+        margin-top: 90px;
+    ">
+        <h2 style="font-size: 2.8rem; margin-bottom: 20px;">Каталог кофе</h2>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+            Отборные сорта со всего мира. Каждое зерно — история вкуса.
+        </p>
+    </section>
+
+    <!-- ФИЛЬТРЫ -->
+    <div class="category-filter">
+        <button class="filter-btn active">Все сорта</button>
+        <button class="filter-btn">Арабика</button>
+        <button class="filter-btn">Робуста</button>
+        <button class="filter-btn">Смеси</button>
+        <button class="filter-btn">Люкс-коллекция</button>
+    </div>
+
+    <!-- ТАБЛИЦА КАТАЛОГА -->
+    <section style="padding: 40px 20px; max-width: 1200px; margin: 0 auto;">
+        <table class="catalog-table">
+            <thead>
+                <tr>
+                    <th width="25%">Сорт кофе</th>
+                    <th width="15%">Тип</th>
+                    <th width="30%">Вкусовой профиль</th>
+                    <th width="15%">Цена за кг</th>
+                    <th width="15%">Наличие</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Арабика Эфиопия Иргачефф</strong></td>
+                    <td>Арабика</td>
+                    <td>Ягодный, цитрусовый, цветочные ноты</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 499 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+                <tr>
+                    <td><strong>Колумбия Супремо AAA</strong></td>
+                    <td>Арабика</td>
+                    <td>Ореховый, карамельный, шоколадное послевкусие</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 299 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+                <tr>
+                    <td><strong>Робуста Вьетнам Премиум</strong></td>
+                    <td>Робуста</td>
+                    <td>Крепкий, землистый, с долгим послевкусием</td>
+                    <td style="font-weight: bold; color: #8B4513;">899 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+                <tr>
+                    <td><strong>Бразилия Сантос</strong></td>
+                    <td>Арабика</td>
+                    <td>Шоколадный, ореховый, мягкая кислотность</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 099 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+                <tr>
+                    <td><strong>ULTIMATE BLEND Signature</strong></td>
+                    <td>Смесь</td>
+                    <td>Баланс арабики и робусты, карамельно-ореховый</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 799 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+                <tr>
+                    <td><strong>Гватемала Антигуа</strong></td>
+                    <td>Арабика</td>
+                    <td>Пряный, с нотами дыма и тёмного шоколада</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 599 ₽</td>
+                    <td class="out-of-stock">Скоро</td>
+                </tr>
+                <tr>
+                    <td><strong>Либерика Камерун</strong></td>
+                    <td>Либерика</td>
+                    <td>Экзотический, дымный, древесные ноты</td>
+                    <td style="font-weight: bold; color: #8B4513;">1 899 ₽</td>
+                    <td class="in-stock">✓ В наличии</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- КАРТОЧКИ ТОВАРОВ -->
+    <section style="padding: 60px 20px; background: #FFF8E1;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #3E2723; font-size: 2.5rem; margin-bottom: 50px;">
+                Рекомендуем попробовать
+            </h2>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center;">
+                <!-- Карточка 1 -->
+                <div style="flex: 1; min-width: 300px; max-width: 350px; 
+                     background: white; border-radius: 15px; overflow: hidden; 
+                     box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                    <img src="images/cofe1.jpg" alt="Арабика" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="color: #3E2723; margin-bottom: 10px;">Арабика Эфиопия</h3>
+                        <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.5;">
+                            Яркий, фруктовый вкус с цветочными нотами
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div style="font-size: 1.5rem; color: #8B4513; font-weight: bold;">
+                                1 499 ₽
+                            </div>
+                            <button style="background: #5D4037; color: white; padding: 10px 25px; 
+                                    border: none; border-radius: 20px; cursor: pointer;">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 2 -->
+                <div style="flex: 1; min-width: 300px; max-width: 350px; 
+                     background: white; border-radius: 15px; overflow: hidden; 
+                     box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                    <img src="images/cofe2.jpg" alt="Робуста" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="color: #3E2723; margin-bottom: 10px;">Робуста Вьетнам</h3>
+                        <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.5;">
+                            Крепкий, с плотным телом и кремовой пенкой
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div style="font-size: 1.5rem; color: #8B4513; font-weight: bold;">
+                                899 ₽
+                            </div>
+                            <button style="background: #5D4037; color: white; padding: 10px 25px; 
+                                    border: none; border-radius: 20px; cursor: pointer;">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Карточка 3 -->
+                <div style="flex: 1; min-width: 300px; max-width: 350px; 
+                     background: white; border-radius: 15px; overflow: hidden; 
+                     box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease;">
+                    <img src="images/cofe3.jpg" alt="Колумбия" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <h3 style="color: #3E2723; margin-bottom: 10px;">Колумбия Супремо</h3>
+                        <p style="color: #5D4037; margin-bottom: 15px; line-height: 1.5;">
+                            Сбалансированный, с нотами карамели и орехов
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div style="font-size: 1.5rem; color: #8B4513; font-weight: bold;">
+                                1 299 ₽
+                            </div>
+                            <button style="background: #5D4037; color: white; padding: 10px 25px; 
+                                    border: none; border-radius: 20px; cursor: pointer;">
+                                В корзину
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer style="background: #3E2723; color: #D7CCC8; padding: 60px 20px 30px; margin-top: 60px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; margin-bottom: 40px;">
+                <div style="flex: 2; min-width: 300px;">
+                    <h3 style="color: #FFCC80; font-size: 1.5rem; margin-bottom: 20px;">ULTIMATE CULTURE</h3>
+                    <p style="margin-bottom: 20px; line-height: 1.6;">
+                        Каталог премиального кофе. С 2018 года поставляем лучшие сорта.
+                    </p>
+                    <p style="color: #FFCC80; font-weight: bold;">
+                        📞 8-904-092-98-27<br>
+                        📧 venkage@yandex.ru
+                    </p>
+                </div>
+                
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="color: #FFCC80; margin-bottom: 20px;">Навигация</h4>
+                    <a href="index.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">Главная</a>
+                    <a href="catalog.html" style="display: block; color: #FFCC80; text-decoration: none; 
+                       margin-bottom: 10px; font-weight: bold;">Каталог кофе</a>
+                    <a href="delivery.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">Доставка и оплата</a>
+                    <a href="about.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">О компании</a>
+                    <a href="contact.html" style="display: block; color: #D7CCC8; text-decoration: none;">
+                        Контакты</a>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #5D4037; padding-top: 30px; text-align: center; 
+                 color: #9E9E9E; font-size: 0.9rem;">
+                © 2025 ULTIMATE CULTURE. Все права защищены.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

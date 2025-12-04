@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE CULTURE | Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 50px 0;
+        }
+        
+        .contact-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            border-top: 4px solid #8B4513;
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-label {
+            display: block;
+            color: #3E2723;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #8B4513;
+        }
+        
+        .work-hours {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        
+        .day-block {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            min-width: 120px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        
+        .map-placeholder {
+            height: 300px;
+            background: linear-gradient(45deg, #F5EBDC, #E8D5B5);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5D4037;
+            font-size: 1.2rem;
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- ШАПКА -->
+<header class="header fixed-header">
+    <div class="header-container">
+        <!-- ЛОГОТИП -->
+        <div class="logo-icon" style="position: absolute; left: 20px; top: 15px;">
+            <img src="images/LOGO.jpg" alt="Логотип" 
+                 style="width: 98px; height: 98px; border-radius: 10px; border: 2px solid #ffd79b;
+                        box-shadow: 0 3px 10px rgba(0,0,0,0.2);">
+        </div>
+        
+        <!-- ЦЕНТРАЛЬНАЯ ЧАСТЬ -->
+        <div class="header-center" style="text-align: center; width: 100%;">
+            <h1 style="color: #ffd79b; text-shadow: 2px 2px 6px rgba(0,0,0,0.5); 
+                font-size: 2.2rem; margin-bottom: 5px; letter-spacing: 1px;">
+                ULTIMATE CULTURE
+            </h1>
+            <p style="color: #D7CCC8; font-size: 14px; font-style: italic;">
+                Контакты
+            </p>
+        </div>
+        
+        <!-- НАВИГАЦИЯ -->
+        <nav class="nav" style="position: absolute; right: 20px; top: 25px;">
+            <a href="index.html" class="nav-link" id="home-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="delivery.html" class="nav-link">Доставка</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contact.html" class="nav-link">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+
+    <!-- ГЕРОЙ -->
+    <section style="
+        background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(62, 39, 35, 0.9));
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+        margin-top: 90px;
+    ">
+        <h2 style="font-size: 2.8rem; margin-bottom: 20px;">Свяжитесь с нами</h2>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+            Мы всегда рады помочь с выбором кофе или ответить на ваши вопросы
+        </p>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section style="padding: 60px 20px; max-width: 1200px; margin: 0 auto;">
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div style="font-size: 3rem; margin-bottom: 20px; color: #8B4513;">📞</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Телефон</h3>
+                <p style="color: #5D4037; margin-bottom: 10px; font-size: 1.1rem;">
+                    <a href="tel:+79040929827" style="color: #8B4513; text-decoration: none; font-weight: bold;">
+                        8-904-092-98-27
+                    </a>
+                </p>
+                <p style="color: #8D6E63; font-size: 0.9rem;">
+                    Ежедневно с 9:00 до 21:00
+                </p>
+            </div>
+            
+            <div class="contact-card">
+                <div style="font-size: 3rem; margin-bottom: 20px; color: #8B4513;">📧</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Email</h3>
+                <p style="color: #5D4037; margin-bottom: 10px; font-size: 1.1rem;">
+                    <a href="mailto:venkage@yandex.ru" style="color: #8B4513; text-decoration: none; font-weight: bold;">
+                        venkage@yandex.ru
+                    </a>
+                </p>
+                <p style="color: #8D6E63; font-size: 0.9rem;">
+                    Для заказов и консультаций
+                </p>
+            </div>
+            
+            <div class="contact-card">
+                <div style="font-size: 3rem; margin-bottom: 20px; color: #8B4513;">📍</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Адрес</h3>
+                <p style="color: #5D4037; margin-bottom: 10px; font-size: 1.1rem;">
+                    г. Москва, ул. Кофейная, д. 1
+                </p>
+                <p style="color: #8D6E63; font-size: 0.9rem;">
+                    Самовывоз с 10:00 до 20:00
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
+    <section style="padding: 60px 20px; background: #FFF8E1;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+                Форма обратной связи
+            </h2>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label">Ваше имя *</label>
+                        <input type="text" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Email *</label>
+                        <input type="email" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Телефон</label>
+                        <input type="tel" class="form-input">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Тема сообщения *</label>
+                        <select class="form-input" required>
+                            <option value="">Выберите тему</option>
+                            <option>Заказ и доставка</option>
+                            <option>Консультация по сортам</option>
+                            <option>Сотрудничество</option>
+                            <option>Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Сообщение *</label>
+                        <textarea class="form-input" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" 
+                            style="background: linear-gradient(45deg, #8B4513, #5D4037); 
+                                   color: white; padding: 18px 40px; border: none; 
+                                   border-radius: 30px; font-size: 1.1rem; font-weight: bold;
+                                   cursor: pointer; width: 100%; transition: all 0.3s ease;">
+                        Отправить сообщение
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГРАФИК РАБОТЫ -->
+    <section style="padding: 60px 20px; max-width: 800px; margin: 0 auto;">
+        <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+            График работы
+        </h2>
+        
+        <div class="work-hours">
+            <div class="day-block">
+                <div style="color: #8B4513; font-weight: bold; margin-bottom: 5px;">ПН-ПТ</div>
+                <div style="color: #5D4037;">10:00 - 20:00</div>
+            </div>
+            
+            <div class="day-block">
+                <div style="color: #8B4513; font-weight: bold; margin-bottom: 5px;">СБ</div>
+                <div style="color: #5D4037;">11:00 - 19:00</div>
+            </div>
+            
+            <div class="day-block">
+                <div style="color: #8B4513; font-weight: bold; margin-bottom: 5px;">ВС</div>
+                <div style="color: #5D4037;">12:00 - 18:00</div>
+            </div>
+        </div>
+        
+        <p style="text-align: center; color: #8D6E63; margin-top: 30px;">
+            * Телефонная поддержка работает с 9:00 до 21:00 ежедневно
+        </p>
+    </section>
+
+    <!-- КАРТА -->
+    <section style="padding: 40px 20px; max-width: 1000px; margin: 0 auto;">
+        <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 30px;">
+            Как нас найти
+        </h2>
+        
+        <div class="map-placeholder">
+            <div style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 20px;">🗺️</div>
+                <p>г. Москва, ул. Кофейная, д. 1</p>
+                <p style="font-size: 1rem; color: #8D6E63; margin-top: 10px;">
+                    Метро: "Кофейная" • Парковка: 2 часа бесплатно
+                </p>
+            </div>
+        </div>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; margin-top: 40px;">
+            <div style="flex: 1; min-width: 200px; background: white; padding: 25px; 
+                 border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2rem; margin-bottom: 15px; color: #8B4513;">🚇</div>
+                <h4 style="color: #3E2723; margin-bottom: 10px;">Метро</h4>
+                <p style="color: #5D4037; font-size: 0.9rem;">
+                    Станция "Кофейная"<br>
+                    5 минут пешком
+                </p>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px; background: white; padding: 25px; 
+                 border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2rem; margin-bottom: 15px; color: #8B4513;">🚗</div>
+                <h4 style="color: #3E2723; margin-bottom: 10px;">Авто</h4>
+                <p style="color: #5D4037; font-size: 0.9rem;">
+                    Бесплатная парковка<br>
+                    2 часа для клиентов
+                </p>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px; background: white; padding: 25px; 
+                 border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2rem; margin-bottom: 15px; color: #8B4513;">🚌</div>
+                <h4 style="color: #3E2723; margin-bottom: 10px;">Общественный транспорт</h4>
+                <p style="color: #5D4037; font-size: 0.9rem;">
+                    Автобусы: 144, 245<br>
+                    Остановка "Кофейная ул."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СОЦИАЛЬНЫЕ СЕТИ -->
+    <section style="padding: 60px 20px; background: #FEF2DD; text-align: center;">
+        <h2 style="color: #3E2723; font-size: 2.2rem; margin-bottom: 30px;">
+            Мы в социальных сетях
+        </h2>
+        
+        <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+            <a href="#" style="display: inline-block; padding: 15px 30px; background: white; 
+               border-radius: 10px; text-decoration: none; color: #3E2723; font-weight: bold;
+               box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease;">
+                📸 Instagram
+            </a>
+            
+            <a href="#" style="display: inline-block; padding: 15px 30px; background: white; 
+               border-radius: 10px; text-decoration: none; color: #3E2723; font-weight: bold;
+               box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease;">
+                📱 Telegram
+            </a>
+            
+            <a href="#" style="display: inline-block; padding: 15px 30px; background: white; 
+               border-radius: 10px; text-decoration: none; color: #3E2723; font-weight: bold;
+               box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease;">
+                ▶️ YouTube
+            </a>
+            
+            <a href="#" style="display: inline-block; padding: 15px 30px; background: white; 
+               border-radius: 10px; text-decoration: none; color: #3E2723; font-weight: bold;
+               box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s ease;">
+                💬 WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer style="background: #3E2723; color: #D7CCC8; padding: 60px 20px 30px; margin-top: 60px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; margin-bottom: 40px;">
+                <div style="flex: 2; min-width: 300px;">
+                    <h3 style="color: #FFCC80; font-size: 1.5rem; margin-bottom: 20px;">ULTIMATE CULTURE</h3>
+                    <p style="margin-bottom: 20px; line-height: 1.6;">
+                        Свяжитесь с нами любым удобным способом. Мы всегда на связи!
+                    </p>
+                    <p style="color: #FFCC80; font-weight: bold;">
+                        📞 8-904-092-98-27 (ежедневно 9:00-21:00)<br>
+                        📧 venkage@yandex.ru<br>
+                        📍 Москва, ул. Кофейная, 1
+                    </p>
+                </div>
+                
+                <div style="flex: 1; min-width: 200px;">
+                    <h4 style="color: #FFCC80; margin-bottom: 20px;">Быстрые ссылки</h4>
+                    <a href="index.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">Главная</a>
+                    <a href="catalog.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">Каталог кофе</a>
+                    <a href="delivery.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">Доставка и оплата</a>
+                    <a href="about.html" style="display: block; color: #D7CCC8; text-decoration: none; 
+                       margin-bottom: 10px;">О компании</a>
+                    <a href="contact.html" style="display: block; color: #FFCC80; text-decoration: none; 
+                       font-weight: bold;">Контакты</a>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #5D4037; padding-top: 30px; text-align: center; 
+                 color: #9E9E9E; font-size: 0.9rem;">
+                © 2025 ULTIMATE CULTURE. Все права защищены.<br>
+                Копирование материалов сайта запрещено.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Обработка формы
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в течение 24 часов.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

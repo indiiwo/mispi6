@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE CULTURE | О компании</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #8B4513;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            margin-left: 0;
+            margin-right: auto;
+        }
+        
+        .timeline-item:nth-child(even) {
+            margin-left: auto;
+            margin-right: 0;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: #8B4513;
+            border-radius: 50%;
+            border: 4px solid #FEF2DD;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -52px;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -52px;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .team-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .team-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .value-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border-top: 4px solid #8B4513;
+        }
+    </style>
+</head>
+<body>
+     <!-- ШАПКА -->
+<header class="header fixed-header">
+    <div class="header-container">
+        <!-- ЛОГОТИП -->
+        <div class="logo-icon" style="position: absolute; left: 20px; top: 15px;">
+            <img src="images/LOGO.jpg" alt="Логотип" 
+                 style="width: 98px; height: 98px; border-radius: 10px; border: 2px solid #ffd79b;
+                        box-shadow: 0 3px 10px rgba(0,0,0,0.2);">
+        </div>
+        
+        <!-- ЦЕНТРАЛЬНАЯ ЧАСТЬ -->
+        <div class="header-center" style="text-align: center; width: 100%;">
+            <h1 style="color: #ffd79b; text-shadow: 2px 2px 6px rgba(0,0,0,0.5); 
+                font-size: 2.2rem; margin-bottom: 5px; letter-spacing: 1px;">
+                ULTIMATE CULTURE
+            </h1>
+            <p style="color: #D7CCC8; font-size: 14px; font-style: italic;">
+                О нас
+            </p>
+        </div>
+        
+        <!-- НАВИГАЦИЯ -->
+        <nav class="nav" style="position: absolute; right: 20px; top: 25px;">
+            <a href="index.html" class="nav-link" id="home-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="delivery.html" class="nav-link">Доставка</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contact.html" class="nav-link">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+    <!-- ГЕРОЙ -->
+    <section style="
+        background: linear-gradient(rgba(93, 64, 55, 0.8), rgba(62, 39, 35, 0.9));
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+        margin-top: 90px;
+    ">
+        <h2 style="font-size: 2.8rem; margin-bottom: 20px;">Наша история</h2>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+            С 2020 года превращаем каждое утро в ритуал наслаждения
+        </p>
+    </section>
+
+    <!-- ИСТОРИЯ -->
+    <section style="padding: 60px 20px; max-width: 1200px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="color: #3E2723; font-size: 2.5rem; margin-bottom: 20px;">
+                Как всё начиналось
+            </h2>
+            <p style="color: #5D4037; font-size: 1.1rem; max-width: 800px; margin: 0 auto; line-height: 1.6;">
+                ULTIMATE CULTURE родилась из простой идеи — делать кофе, который стоит того, 
+                чтобы ради него просыпаться. Наш основатель, путешествуя по кофейным плантациям 
+                Эфиопии, понял, что настоящее наслаждение начинается с качества зерна.
+            </p>
+        </div>
+        
+        <!-- ЛЕНТА ВРЕМЕНИ -->
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">2020</h3>
+                    <p style="color: #5D4037;">
+                        Открытие первой обжарки в Москве. Начало работы с фермерами Эфиопии.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">2021</h3>
+                    <p style="color: #5D4037;">
+                        Запуск онлайн-магазина. Расширение географии поставок до 5 стран.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">2021</h3>
+                    <p style="color: #5D4037;">
+                        Открытие собственной лаборатории контроля качества. Сертификация Organic.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">2023</h3>
+                    <p style="color: #5D4037;">
+                        Запуск программы устойчивого развития. Поддержка 20+ фермерских хозяйств.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <h3 style="color: #8B4513; margin-bottom: 10px;">2025</h3>
+                    <p style="color: #5D4037;">
+                        10 000+ довольных клиентов. Более 50 уникальных сортов в каталоге.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦЕННОСТИ -->
+    <section style="padding: 80px 20px; background: #FFF8E1;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #3E2723; font-size: 2.5rem; margin-bottom: 50px;">
+                Наши ценности
+            </h2>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🌱</div>
+                    <h3 style="color: #3E2723; margin-bottom: 15px;">Устойчивость</h3>
+                    <p style="color: #5D4037;">
+                        Работаем только с фермерами, практикующими органическое земледелие
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">✨</div>
+                    <h3 style="color: #3E2723; margin-bottom: 15px;">Качество</h3>
+                    <p style="color: #5D4037;">
+                        Каждое зерно проходит 4 этапа контроля перед обжаркой
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">🤝</div>
+                    <h3 style="color: #3E2723; margin-bottom: 15px;">Прозрачность</h3>
+                    <p style="color: #5D4037;">
+                        Знаем историю каждого зерна от плантации до вашей чашки
+                    </p>
+                </div>
+                
+                <div class="value-card">
+                    <div style="font-size: 3rem; margin-bottom: 20px;">❤️</div>
+                    <h3 style="color: #3E2723; margin-bottom: 15px;">Страсть</h3>
+                    <p style="color: #5D4037;">
+                        Кофе — это не бизнес, а искусство, которому мы посвятили жизнь
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОМАНДА -->
+    <section style="padding: 80px 20px; max-width: 1200px; margin: 0 auto;">
+        <h2 style="text-align: center; color: #3E2723; font-size: 2.5rem; margin-bottom: 50px;">
+            Наша команда
+        </h2>
+        
+        <div class="team-grid">
+            <div class="team-card">
+                <div style="height: 200px; background: linear-gradient(45deg, #8B4513, #D4AF37); 
+                     display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                    👨‍🍳
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Ян Александрович Ким</h3>
+                    <p style="color: #8B4513; font-weight: bold; margin-bottom: 10px;">Главный обжарщик</p>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        15 лет опыта. Специалист по арабике. Автор фирменных смесей.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="team-card">
+                <div style="height: 200px; background: linear-gradient(45deg, #8B4513, #D4AF37); 
+                     display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                    👩‍🌾
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Екатерина Алексеевна Фомина</h3>
+                    <p style="color: #8B4513; font-weight: bold; margin-bottom: 10px;">Закупщик</p>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        Путешествует по плантациям, отбирая лучшие лоты для наших клиентов.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="team-card">
+                <div style="height: 200px; background: linear-gradient(45deg, #8B4513, #D4AF37); 
+                     display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem;">
+                    👨‍💼
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Вера Дмитриевна Мартынюк</h3>
+                    <p style="color: #8B4513; font-weight: bold; margin-bottom: 10px;">Основатель</p>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        Идеолог бренда. Автор философии "кофе как искусство".
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕРТИФИКАТЫ -->
+    <section style="padding: 60px 20px; background: #FEF2DD; text-align: center;">
+        <h2 style="color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">Наши сертификаты</h2>
+        
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; max-width: 1000px; margin: 0 auto;">
+            <div style="background: white; padding: 30px; border-radius: 10px; min-width: 200px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">⭐</div>
+                <h3 style="color: #3E2723; margin-bottom: 10px;">Organic EU</h3>
+                <p style="color: #5D4037; font-size: 0.9rem;">Европейский сертификат органической продукции</p>
+            </div>
+            
+            <div style="background: white; padding: 30px; border-radius: 10px; min-width: 200px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">🌍</div>
+                <h3 style="color: #3E2723; margin-bottom: 10px;">Fair Trade</h3>
+                <p style="color: #5D4037; font-size: 0.9rem;">Справедливая торговля с фермерами</p>
+            </div>
+            
+            <div style="background: white; padding: 30px; border-radius: 10px; min-width: 200px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <div style="font-size: 2.5rem; margin-bottom: 15px;">♻️</div>
+                <h3 style="color: #3E2723; margin-bottom: 10px;">Eco-Friendly</h3>
+                <p style="color: #5D4037; font-size: 0.9rem;">Экологичная упаковка и логистика</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer style="background: #3E2723; color: #D7CCC8; padding: 60px 20px 30px; margin-top: 60px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; margin-bottom: 40px;">
+                <div style="flex: 2; min-width: 300px;">
+                    <h3 style="color: #FFCC80; font-size: 1.5rem; margin-bottom: 20px;">ULTIMATE CULTURE</h3>
+                    <p style="margin-bottom: 20px; line-height: 1.6;">
+                        С 2020 года создаём кофе, который становится частью ваших лучших моментов.
+                    </p>
+                    <p style="color: #FFCC80; font-weight: bold;">
+                        📞 8-904-092-98-27<br>
+                        📧 venkage@yandex.ru
+                    </p>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #5D4037; padding-top: 30px; text-align: center; 
+                 color: #9E9E9E; font-size: 0.9rem;">
+                © 2020-2025 ULTIMATE CULTURE. Все права защищены.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

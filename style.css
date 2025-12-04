@@ -1,0 +1,366 @@
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #FEF2DD;
+    color: #5D4037;
+    line-height: 1.6;
+}
+
+/* ===== ШАПКА (теперь контрастная!) ===== */
+.header {
+    background-color: #633e37;
+    padding: 15px 0;
+    position: relative;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #fed597;
+}
+
+.logo-text h1 {
+    color: #f6d096;
+    font-size: 24px;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.logo-text p {
+    color: #D7CCC8;
+    font-size: 14px;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #FFCC80;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* ПСЕВДОКЛАСС hover */
+.nav-link:hover {
+    background-color: #5D4037;
+    color: #FFE0B2;
+    transform: translateY(-2px);
+}
+
+/* ПСЕВДОКЛАСС active */
+.nav-link:active {
+    background-color: #8B4513;
+    transform: translateY(0);
+}
+
+/* Селектор по ID */
+#home-link {
+    background-color: #5D4037;
+    border: 2px solid #FFCC80;
+}
+
+/* ===== ГЕРОЙ ===== */
+.hero {
+    background: linear-gradient(rgba(62, 39, 35, 0.85), rgba(62, 39, 35, 0.95)), 
+                url('shapka.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    margin-top: 0;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* ===== КНОПКИ ===== */
+.btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #8B4513, #D4AF37);
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+    background: linear-gradient(45deg, #D4AF37, #8B4513);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* ===== КАРТОЧКИ ТОВАРОВ ===== */
+.products {
+    padding: 60px 20px;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product-card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ПСЕВДОКЛАСС nth-child */
+.product-card:nth-child(odd) {
+    border-top: 4px solid #df1717;
+}
+
+.product-card:nth-child(even) {
+    border-top: 4px solid #0f8613cb;
+}
+
+/* ===== СЕКЦИОННЫЕ ЗАГОЛОВКИ ===== */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #3E2723;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+/* ПСЕВДОЭЛЕМЕНТЫ */
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #8B4513, transparent);
+}
+
+/* ===== ФУТЕР ===== */
+.footer {
+    background: #3E2723;
+    color: #D7CCC8;
+    padding: 60px 0 30px;
+}
+
+.footer a {
+    color: #D7CCC8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #FFCC80;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 992px) {
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+    
+    .products-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        gap: 10px;
+    }
+    
+    .nav-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    .hero {
+        padding: 100px 20px;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .product-card {
+        min-width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-link {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
+
+/* ===== ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ ===== */
+/* Таблица для прайс-листа */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.price-table th {
+    background: #3E2723;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.price-table td {
+    padding: 15px;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+/* Чередование строк */
+.price-table tr:nth-child(even) {
+    background: #FEF2DD;
+}
+
+.price-table tr:hover {
+    background: #FFE0B2;
+}
+
+/* Форма подписки */
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.newsletter-input {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #8B4513;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+}
+
+.newsletter-btn {
+    padding: 15px 30px;
+    background: #8B4513;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.newsletter-btn:hover {
+    background: #5D4037;
+}
+
+/* CSS фильтры для изображений */
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.product-card:hover img {
+    filter: brightness(1.1) contrast(1.1);
+    transform: scale(1.05);
+}

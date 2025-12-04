@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE CULTURE | Доставка и оплата</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .delivery-steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin: 50px 0;
+            gap: 20px;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #8B4513;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+        
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .payment-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #FFE0B2;
+            transition: transform 0.3s ease;
+        }
+        
+        .payment-card:hover {
+            transform: translateY(-5px);
+            border-color: #8B4513;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #E0E0E0;
+            padding: 20px 0;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #3E2723;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            color: #5D4037;
+            margin-top: 10px;
+            display: none;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- ШАПКА -->
+<header class="header fixed-header">
+    <div class="header-container">
+        <!-- ЛОГОТИП -->
+        <div class="logo-icon" style="position: absolute; left: 20px; top: 15px;">
+            <img src="images/LOGO.jpg" alt="Логотип" 
+                 style="width: 98px; height: 98px; border-radius: 10px; border: 2px solid #ffd79b;
+                        box-shadow: 0 3px 10px rgba(0,0,0,0.2);">
+        </div>
+        
+        <!-- ЦЕНТРАЛЬНАЯ ЧАСТЬ -->
+        <div class="header-center" style="text-align: center; width: 100%;">
+            <h1 style="color: #ffd79b; text-shadow: 2px 2px 6px rgba(0,0,0,0.5); 
+                font-size: 2.2rem; margin-bottom: 5px; letter-spacing: 1px;">
+                ULTIMATE CULTURE
+            </h1>
+            <p style="color: #D7CCC8; font-size: 14px; font-style: italic;">
+                Доставка и оплата
+            </p>
+        </div>
+        
+        <!-- НАВИГАЦИЯ -->
+        <nav class="nav" style="position: absolute; right: 20px; top: 25px;">
+            <a href="index.html" class="nav-link" id="home-link">Главная</a>
+            <a href="catalog.html" class="nav-link">Каталог</a>
+            <a href="delivery.html" class="nav-link">Доставка</a>
+            <a href="about.html" class="nav-link">О нас</a>
+            <a href="contact.html" class="nav-link">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+
+    <!-- ГЕРОЙ -->
+    <section style="
+        background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(62, 39, 35, 0.9));
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+        margin-top: 90px;
+    ">
+        <h2 style="font-size: 2.8rem; margin-bottom: 20px;">Доставка и оплата</h2>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+            Быстрая доставка по всей России. Удобные способы оплаты.
+        </p>
+    </section>
+
+    <!-- ШАГИ ДОСТАВКИ -->
+    <section style="padding: 60px 20px; max-width: 1200px; margin: 0 auto;">
+        <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+            Как получить заказ
+        </h2>
+        
+        <div class="delivery-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Выберите кофе</h3>
+                <p style="color: #5D4037; line-height: 1.5;">
+                    Выберите любимый сорт в каталоге и добавьте в корзину
+                </p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Оформите заказ</h3>
+                <p style="color: #5D4037; line-height: 1.5;">
+                    Укажите адрес доставки и выберите способ оплаты
+                </p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Оплатите</h3>
+                <p style="color: #5D4037; line-height: 1.5;">
+                    Оплатите заказ онлайн или при получении
+                </p>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3 style="color: #3E2723; margin-bottom: 15px;">Получите заказ</h3>
+                <p style="color: #5D4037; line-height: 1.5;">
+                    Курьер доставит кофе в удобное для вас время
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СПОСОБЫ ОПЛАТЫ -->
+    <section style="padding: 60px 20px; background: #FFF8E1;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+                Способы оплаты
+            </h2>
+            
+            <div class="payment-methods">
+                <div class="payment-card">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">💳</div>
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Банковской картой</h3>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        Visa, MasterCard, МИР
+                    </p>
+                </div>
+                
+                <div class="payment-card">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">📱</div>
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Электронные кошельки</h3>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        ЮMoney, Qiwi, WebMoney
+                    </p>
+                </div>
+                
+                <div class="payment-card">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">🏦</div>
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">Банковский перевод</h3>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        Счёт для юридических лиц
+                    </p>
+                </div>
+                
+                <div class="payment-card">
+                    <div style="font-size: 2.5rem; margin-bottom: 15px;">📦</div>
+                    <h3 style="color: #3E2723; margin-bottom: 10px;">При получении</h3>
+                    <p style="color: #5D4037; font-size: 0.9rem;">
+                        Наличными или картой курьеру
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ТАБЛИЦА СРОКОВ ДОСТАВКИ -->
+    <section style="padding: 60px 20px; max-width: 1200px; margin: 0 auto;">
+        <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+            Сроки доставки
+        </h2>
+        
+        <table style="width: 100%; border-collapse: collapse; background: white; 
+               border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <thead>
+                <tr style="background: #3E2723; color: white;">
+                    <th style="padding: 20px; text-align: left;">Регион</th>
+                    <th style="padding: 20px; text-align: left;">Срок доставки</th>
+                    <th style="padding: 20px; text-align: left;">Стоимость</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="border-bottom: 1px solid #E0E0E0;">
+                    <td style="padding: 20px;"><strong>Москва</strong></td>
+                    <td style="padding: 20px;">1-2 рабочих дня</td>
+                    <td style="padding: 20px;">Бесплатно от 3000₽</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #E0E0E0; background: #FEF2DD;">
+                    <td style="padding: 20px;"><strong>Московская область</strong></td>
+                    <td style="padding: 20px;">2-3 рабочих дня</td>
+                    <td style="padding: 20px;">от 300₽</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #E0E0E0;">
+                    <td style="padding: 20px;"><strong>Санкт-Петербург</strong></td>
+                    <td style="padding: 20px;">2-4 рабочих дня</td>
+                    <td style="padding: 20px;">от 400₽</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #E0E0E0; background: #FEF2DD;">
+                    <td style="padding: 20px;"><strong>Другие города России</strong></td>
+                    <td style="padding: 20px;">3-7 рабочих дней</td>
+                    <td style="padding: 20px;">от 500₽</td>
+                </tr>
+                <tr>
+                    <td style="padding: 20px;"><strong>Самовывоз</strong></td>
+                    <td style="padding: 20px;">В день заказа</td>
+                    <td style="padding: 20px;">Бесплатно</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- FAQ -->
+    <section style="padding: 60px 20px; background: #FFF8E1;">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2 style="text-align: center; color: #3E2723; font-size: 2.2rem; margin-bottom: 40px;">
+                Частые вопросы
+            </h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    Как отследить заказ?
+                    <span style="font-size: 1.2rem;">+</span>
+                </div>
+                <div class="faq-answer">
+                    После отправки заказа мы вышлем вам трек-номер для отслеживания на почту и в SMS.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    Можно ли изменить адрес доставки?
+                    <span style="font-size: 1.2rem;">+</span>
+                </div>
+                <div class="faq-answer">
+                    Да, вы можете изменить адрес доставки до момента передачи заказа курьеру.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    Что делать, если товар повреждён?
+                    <span style="font-size: 1.2rem;">+</span>
+                </div>
+                <div class="faq-answer">
+                    Сфотографируйте повреждение и свяжитесь с нами в течение 24 часов. Мы заменим товар.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    Есть ли доставка в выходные?
+                    <span style="font-size: 1.2rem;">+</span>
+                </div>
+                <div class="faq-answer">
+                    Да, доставка осуществляется и в выходные дни. Выберите удобное время при оформлении заказа.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer style="background: #3E2723; color: #D7CCC8; padding: 60px 20px 30px; margin-top: 60px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: flex; flex-wrap: wrap; gap: 60px; margin-bottom: 40px;">
+                <div style="flex: 2; min-width: 300px;">
+                    <h3 style="color: #FFCC80; font-size: 1.5rem; margin-bottom: 20px;">ULTIMATE CULTURE</h3>
+                    <p style="margin-bottom: 20px; line-height: 1.6;">
+                        Быстрая и надёжная доставка премиального кофе по всей России.
+                    </p>
+                    <p style="color: #FFCC80; font-weight: bold;">
+                        📞 8-904-092-98-27 (доставка)<br>
+                        📧 delivery@ultimate.ru
+                    </p>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #5D4037; padding-top: 30px; text-align: center; 
+                 color: #9E9E9E; font-size: 0.9rem;">
+                © 2025 ULTIMATE CULTURE. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ аккордеон
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+                
+                const icon = question.querySelector('span');
+                icon.textContent = item.classList.contains('active') ? '−' : '+';
+            });
+        });
+    </script>
+</body>
+</html>
